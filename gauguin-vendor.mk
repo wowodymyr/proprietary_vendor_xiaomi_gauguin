@@ -526,6 +526,7 @@ PRODUCT_PACKAGES += \
     libStDrvInt \
     libSuperSensor \
     libSuperSensorCPU \
+    libadreno_app_profiles \
     libadsp_default_listener \
     libadsprpc \
     libalCFR \
@@ -603,6 +604,7 @@ PRODUCT_PACKAGES += \
     libkeymasterprovision \
     libkeymasterutils \
     liblbs_core \
+    libllvm-qgl \
     libloc_api_v02 \
     libloc_api_wds \
     liblocationservice \
@@ -811,6 +813,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.imsrtpservice@3.0-service-Impl \
     vendor.qti.imsrtpservice@3.0_vendor \
     vendor.qti.latency@2.0 \
+    vendor.qti.qspmhal@1.0 \
     capi_v2_aptX_CLHDADV_Encoder \
     capi_v2_aptX_CLHDAD_Speech_Decoder \
     libMIAIHDR_skel \
