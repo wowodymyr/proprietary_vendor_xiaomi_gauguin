@@ -6347,7 +6347,7 @@ cc_prebuilt_library_shared {
                 "libcamximageformatutils",
                 "libcamxncs",
                 "libcamxstatscore",
-                "libmegface",
+                "libmegface_vendor",
                 "libMegviiFacepp-0.5.2",
                 "libz",
                 "libdl",
